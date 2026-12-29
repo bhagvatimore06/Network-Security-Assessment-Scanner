@@ -1,20 +1,16 @@
-
 # Network Security Assessment Scanner
 
-## Project Description
-This project is a Python-based Network Security Assessment tool.
-It scans a target system, identifies open and filtered ports,
-detects running services, analyzes risk levels and checks for
-known vulnerabilities using Nmap.
+## About the Project
+Network Security Assessment Scanner is a Python-based web application designed to perform basic network security assessments. It scans network ports, identifies running services, analyzes risk levels, and generates PDF security reports.
 
 ## Features
 - Network port scanning using Nmap
+- Open and filtered port detection
 - Service and version detection
-- CVE detection using Nmap Vulners script
-- Risk classification (High, Medium, Low)
-- Vulnerability analysis
+- Risk level classification
+- CVE information checking using Nmap Vulners
 - Web-based security dashboard
-- PDF security assessment report
+- PDF report generation
 
 ## Technologies Used
 - Python
@@ -22,30 +18,43 @@ known vulnerabilities using Nmap.
 - Nmap
 - Python-Nmap
 - ReportLab
-- HTML and CSS
+- HTML
+- CSS
+
+## Project Modules
+1. `app.py` – Main Flask application and dashboard.
+2. `scanner.py` – Performs network scanning.
+3. `risk_analyzer.py` – Analyzes security risk levels.
+4. `vulnerability_analyzer.py` – Checks service-related vulnerabilities.
+5. `report_generator.py` – Generates PDF security reports.
 
 ## Installation
 
-1. Install Python.
-2. Install Nmap and ensure it is available in PATH.
-3. Open the project folder in Command Prompt.
-4. Install dependencies:
+1. Install Python and Nmap.
+2. Clone this repository.
+3. Open the project folder.
+4. Install required libraries:
 
-   pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
-## Run the Project
+## How to Run
 
-Run the following command:
+```bash
+python app.py
+```
 
-   python app.py
+Open the browser and visit:
 
-Open your browser and visit:
+`http://127.0.0.1:5000`
 
-   http://127.0.0.1:5000
-
-## Target
-Default target: 127.0.0.1 (Localhost)
+## Default Target
+`127.0.0.1` (Localhost)
 
 ## Disclaimer
-This tool is intended for educational purposes and
-authorized security testing only.
+This project is developed for educational purposes and authorized security testing only. Scan only systems for which you have permission.
+
+## Developed By
+Bhagvati More
+
